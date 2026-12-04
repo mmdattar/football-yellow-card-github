@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:07:35Z",
+  "updatedAt": "2026-12-04T13:10:29Z",
   "source": "football-data.co.uk + OpenFootball + ESPN",
   "leagues": {
     "eng.1": [
@@ -185,6 +185,24 @@
       },
       {
         "id": "fduk-past-eng.1-0",
+        "home": "Tottenham",
+        "away": "Fulham",
+        "date": "03/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "1 - 1",
+        "venue": "فصل 2627",
+        "referee": "P Tierney",
+        "refAssignedByApi": true,
+        "stateVal": 1,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 3,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-1",
         "home": "Newcastle",
         "away": "Man United",
         "date": "02/12/2026",
@@ -202,7 +220,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-1",
+        "id": "fduk-past-eng.1-2",
         "home": "Brentford",
         "away": "Arsenal",
         "date": "02/12/2026",
@@ -220,7 +238,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-2",
+        "id": "fduk-past-eng.1-3",
         "home": "Bournemouth",
         "away": "Brighton",
         "date": "02/12/2026",
@@ -238,7 +256,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-3",
+        "id": "fduk-past-eng.1-4",
         "home": "Aston Villa",
         "away": "Everton",
         "date": "02/12/2026",
@@ -256,7 +274,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-4",
+        "id": "fduk-past-eng.1-5",
         "home": "Man City",
         "away": "Leeds",
         "date": "02/12/2026",
@@ -274,7 +292,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-5",
+        "id": "fduk-past-eng.1-6",
         "home": "Liverpool",
         "away": "Sunderland",
         "date": "02/12/2026",
@@ -292,7 +310,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-6",
+        "id": "fduk-past-eng.1-7",
         "home": "Hull",
         "away": "Nott'm Forest",
         "date": "02/12/2026",
@@ -310,7 +328,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-7",
+        "id": "fduk-past-eng.1-8",
         "home": "Chelsea",
         "away": "Crystal Palace",
         "date": "02/12/2026",
@@ -328,7 +346,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-8",
+        "id": "fduk-past-eng.1-9",
         "home": "Coventry",
         "away": "Ipswich",
         "date": "01/12/2026",
@@ -346,7 +364,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-9",
+        "id": "fduk-past-eng.1-10",
         "home": "Arsenal",
         "away": "Man City",
         "date": "29/11/2026",
@@ -364,7 +382,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-10",
+        "id": "fduk-past-eng.1-11",
         "home": "Sunderland",
         "away": "Tottenham",
         "date": "29/11/2026",
@@ -382,7 +400,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-11",
+        "id": "fduk-past-eng.1-12",
         "home": "Fulham",
         "away": "Bournemouth",
         "date": "29/11/2026",
@@ -400,7 +418,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-12",
+        "id": "fduk-past-eng.1-13",
         "home": "Crystal Palace",
         "away": "Hull",
         "date": "29/11/2026",
@@ -418,7 +436,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-13",
+        "id": "fduk-past-eng.1-14",
         "home": "Brighton",
         "away": "Newcastle",
         "date": "29/11/2026",
@@ -436,7 +454,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-14",
+        "id": "fduk-past-eng.1-15",
         "home": "Everton",
         "away": "Liverpool",
         "date": "29/11/2026",
@@ -454,7 +472,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-15",
+        "id": "fduk-past-eng.1-16",
         "home": "Ipswich",
         "away": "Aston Villa",
         "date": "28/11/2026",
@@ -472,7 +490,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-16",
+        "id": "fduk-past-eng.1-17",
         "home": "Man United",
         "away": "Brentford",
         "date": "28/11/2026",
@@ -490,7 +508,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-17",
+        "id": "fduk-past-eng.1-18",
         "home": "Leeds",
         "away": "Coventry",
         "date": "28/11/2026",
@@ -508,7 +526,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-18",
+        "id": "fduk-past-eng.1-19",
         "home": "Nott'm Forest",
         "away": "Chelsea",
         "date": "27/11/2026",
@@ -523,24 +541,6 @@
         "varVal": 5,
         "marketLine": 4.0,
         "actualYc": 5,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-19",
-        "home": "Brentford",
-        "away": "Everton",
-        "date": "23/11/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "4 - 0",
-        "venue": "فصل 2627",
-        "referee": "C Pawson",
-        "refAssignedByApi": true,
-        "stateVal": -2,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 1,
         "source": "football-data.co.uk"
       }
     ],
@@ -3743,6 +3743,14 @@
       "foulsPg": 21.0
     },
     {
+      "id": "p-tierney",
+      "name": "P Tierney",
+      "matches": 7,
+      "yc": 27,
+      "ycpg": 3.86,
+      "foulsPg": 23.86
+    },
+    {
       "id": "s-attwell",
       "name": "S Attwell",
       "matches": 7,
@@ -3765,14 +3773,6 @@
       "yc": 28,
       "ycpg": 4.0,
       "foulsPg": 24.57
-    },
-    {
-      "id": "p-tierney",
-      "name": "P Tierney",
-      "matches": 6,
-      "yc": 24,
-      "ycpg": 4.0,
-      "foulsPg": 24.0
     },
     {
       "id": "t-harrington",
