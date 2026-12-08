@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:07:43Z",
+  "updatedAt": "2026-12-08T18:53:37Z",
   "source": "football-data.co.uk + OpenFootball + ESPN",
   "leagues": {
     "eng.1": [
@@ -3059,10 +3059,10 @@
         "id": "espn-uefa.champions-401915290",
         "home": "Viking FK",
         "away": "Feyenoord Rotterdam",
-        "date": "2026-12-08 17:45",
+        "date": "زنده (51')",
         "status": "upcoming",
-        "isLive": false,
-        "score": "در پیش رو",
+        "isLive": true,
+        "score": "2 - 1",
         "venue": "Viking Stadion",
         "referee": "",
         "refAssignedByApi": false,
@@ -3070,17 +3070,17 @@
         "crowdVal": 7,
         "varVal": 6,
         "marketLine": 4.5,
-        "actualYc": null,
+        "actualYc": 0,
         "source": "ESPN (Server)"
       },
       {
         "id": "espn-uefa.champions-401915372",
         "home": "Villarreal",
         "away": "Sabah FK",
-        "date": "2026-12-08 17:45",
+        "date": "زنده (50')",
         "status": "upcoming",
-        "isLive": false,
-        "score": "در پیش رو",
+        "isLive": true,
+        "score": "2 - 1",
         "venue": "Estadio de la Cerámica",
         "referee": "",
         "refAssignedByApi": false,
@@ -3088,7 +3088,7 @@
         "crowdVal": 7,
         "varVal": 6,
         "marketLine": 4.5,
-        "actualYc": null,
+        "actualYc": 1,
         "source": "ESPN (Server)"
       },
       {
