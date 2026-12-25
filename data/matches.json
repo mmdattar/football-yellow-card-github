@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:33:56Z",
+  "updatedAt": "2026-12-25T04:56:10Z",
   "source": "football-data.co.uk + OpenFootball + ESPN",
   "leagues": {
     "eng.1": [
@@ -716,6 +716,24 @@
         "isLive": false,
         "score": "در پیش رو",
         "venue": "Estadio La Cartuja",
+        "referee": "",
+        "refAssignedByApi": false,
+        "stateVal": 0,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.5,
+        "actualYc": null,
+        "source": "ESPN (Server)"
+      },
+      {
+        "id": "espn-esp.1-401882742",
+        "home": "Elche",
+        "away": "Getafe",
+        "date": "2027-01-08 20:00",
+        "status": "upcoming",
+        "isLive": false,
+        "score": "در پیش رو",
+        "venue": "Estadio Martínez Valero",
         "referee": "",
         "refAssignedByApi": false,
         "stateVal": 0,
@@ -1719,6 +1737,24 @@
       }
     ],
     "ger.1": [
+      {
+        "id": "espn-ger.1-401884691",
+        "home": "Borussia Dortmund",
+        "away": "Mainz",
+        "date": "2027-01-08 19:30",
+        "status": "upcoming",
+        "isLive": false,
+        "score": "در پیش رو",
+        "venue": "Signal Iduna Park",
+        "referee": "",
+        "refAssignedByApi": false,
+        "stateVal": 0,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": null,
+        "source": "ESPN (Server)"
+      },
       {
         "id": "fduk-past-ger.1-0",
         "home": "Schalke 04",
