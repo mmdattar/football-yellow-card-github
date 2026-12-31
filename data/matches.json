@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:21:49Z",
+  "updatedAt": "2026-12-31T13:59:02Z",
   "source": "football-data.co.uk + OpenFootball + ESPN",
   "leagues": {
     "eng.1": [
@@ -185,6 +185,186 @@
       },
       {
         "id": "fduk-past-eng.1-0",
+        "home": "Ipswich",
+        "away": "Chelsea",
+        "date": "30/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "0 - 4",
+        "venue": "فصل 2627",
+        "referee": "D England",
+        "refAssignedByApi": true,
+        "stateVal": -2,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 4,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-1",
+        "home": "Aston Villa",
+        "away": "Liverpool",
+        "date": "30/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "2 - 5",
+        "venue": "فصل 2627",
+        "referee": "A Madley",
+        "refAssignedByApi": true,
+        "stateVal": -2,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 4,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-2",
+        "home": "Newcastle",
+        "away": "Nott'm Forest",
+        "date": "30/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "2 - 2",
+        "venue": "فصل 2627",
+        "referee": "S Hooper",
+        "refAssignedByApi": true,
+        "stateVal": 1,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 4,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-3",
+        "home": "Man United",
+        "away": "Sunderland",
+        "date": "30/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "2 - 0",
+        "venue": "فصل 2627",
+        "referee": "S Attwell",
+        "refAssignedByApi": true,
+        "stateVal": -1,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 7,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-4",
+        "home": "Fulham",
+        "away": "Arsenal",
+        "date": "30/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "1 - 2",
+        "venue": "فصل 2627",
+        "referee": "C Pawson",
+        "refAssignedByApi": true,
+        "stateVal": 1,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 2,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-5",
+        "home": "Crystal Palace",
+        "away": "Bournemouth",
+        "date": "30/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "0 - 2",
+        "venue": "فصل 2627",
+        "referee": "A Kitchen",
+        "refAssignedByApi": true,
+        "stateVal": -1,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 6,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-6",
+        "home": "Coventry",
+        "away": "Brentford",
+        "date": "30/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "1 - 3",
+        "venue": "فصل 2627",
+        "referee": "J Smith",
+        "refAssignedByApi": true,
+        "stateVal": -1,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 4,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-7",
+        "home": "Everton",
+        "away": "Man City",
+        "date": "29/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "0 - 0",
+        "venue": "فصل 2627",
+        "referee": "C Kavanagh",
+        "refAssignedByApi": true,
+        "stateVal": 1,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 2,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-8",
+        "home": "Tottenham",
+        "away": "Brighton",
+        "date": "29/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "1 - 1",
+        "venue": "فصل 2627",
+        "referee": "J Gillett",
+        "refAssignedByApi": true,
+        "stateVal": 1,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 8,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-9",
+        "home": "Hull",
+        "away": "Leeds",
+        "date": "29/12/2026",
+        "status": "past",
+        "isLive": false,
+        "score": "0 - 5",
+        "venue": "فصل 2627",
+        "referee": "T Bramall",
+        "refAssignedByApi": true,
+        "stateVal": -2,
+        "crowdVal": 6,
+        "varVal": 5,
+        "marketLine": 4.0,
+        "actualYc": 3,
+        "source": "football-data.co.uk"
+      },
+      {
+        "id": "fduk-past-eng.1-10",
         "home": "Crystal Palace",
         "away": "Arsenal",
         "date": "27/12/2026",
@@ -202,7 +382,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-1",
+        "id": "fduk-past-eng.1-11",
         "home": "Man United",
         "away": "Nott'm Forest",
         "date": "27/12/2026",
@@ -220,7 +400,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-2",
+        "id": "fduk-past-eng.1-12",
         "home": "Coventry",
         "away": "Chelsea",
         "date": "27/12/2026",
@@ -238,7 +418,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-3",
+        "id": "fduk-past-eng.1-13",
         "home": "Newcastle",
         "away": "Man City",
         "date": "26/12/2026",
@@ -256,7 +436,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-4",
+        "id": "fduk-past-eng.1-14",
         "home": "Hull",
         "away": "Liverpool",
         "date": "26/12/2026",
@@ -274,7 +454,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-5",
+        "id": "fduk-past-eng.1-15",
         "home": "Tottenham",
         "away": "Bournemouth",
         "date": "26/12/2026",
@@ -292,7 +472,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-6",
+        "id": "fduk-past-eng.1-16",
         "home": "Ipswich",
         "away": "Brentford",
         "date": "26/12/2026",
@@ -310,7 +490,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-7",
+        "id": "fduk-past-eng.1-17",
         "home": "Fulham",
         "away": "Brighton",
         "date": "26/12/2026",
@@ -328,7 +508,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-8",
+        "id": "fduk-past-eng.1-18",
         "home": "Everton",
         "away": "Sunderland",
         "date": "26/12/2026",
@@ -346,7 +526,7 @@
         "source": "football-data.co.uk"
       },
       {
-        "id": "fduk-past-eng.1-9",
+        "id": "fduk-past-eng.1-19",
         "home": "Aston Villa",
         "away": "Leeds",
         "date": "26/12/2026",
@@ -361,186 +541,6 @@
         "varVal": 5,
         "marketLine": 4.0,
         "actualYc": 5,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-10",
-        "home": "Chelsea",
-        "away": "Aston Villa",
-        "date": "21/12/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "0 - 2",
-        "venue": "فصل 2627",
-        "referee": "J Brooks",
-        "refAssignedByApi": true,
-        "stateVal": -1,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 7,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-11",
-        "home": "Arsenal",
-        "away": "Man United",
-        "date": "20/12/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "3 - 2",
-        "venue": "فصل 2627",
-        "referee": "J Gillett",
-        "refAssignedByApi": true,
-        "stateVal": 1,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 6,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-12",
-        "home": "Sunderland",
-        "away": "Crystal Palace",
-        "date": "20/12/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "2 - 2",
-        "venue": "فصل 2627",
-        "referee": "A Madley",
-        "refAssignedByApi": true,
-        "stateVal": 1,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 4,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-13",
-        "home": "Nott'm Forest",
-        "away": "Everton",
-        "date": "20/12/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "2 - 1",
-        "venue": "فصل 2627",
-        "referee": "S Barrott",
-        "refAssignedByApi": true,
-        "stateVal": 1,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 5,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-14",
-        "home": "Brighton",
-        "away": "Ipswich",
-        "date": "20/12/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "4 - 0",
-        "venue": "فصل 2627",
-        "referee": "A Herczeg",
-        "refAssignedByApi": true,
-        "stateVal": -2,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 3,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-15",
-        "home": "Liverpool",
-        "away": "Tottenham",
-        "date": "19/12/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "2 - 1",
-        "venue": "فصل 2627",
-        "referee": "C Kavanagh",
-        "refAssignedByApi": true,
-        "stateVal": 1,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 7,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-16",
-        "home": "Man City",
-        "away": "Hull",
-        "date": "19/12/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "2 - 1",
-        "venue": "فصل 2627",
-        "referee": "S Hooper",
-        "refAssignedByApi": true,
-        "stateVal": 1,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 5,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-17",
-        "home": "Leeds",
-        "away": "Fulham",
-        "date": "19/12/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "3 - 0",
-        "venue": "فصل 2627",
-        "referee": "P Bankes",
-        "refAssignedByApi": true,
-        "stateVal": -2,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 6,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-18",
-        "home": "Bournemouth",
-        "away": "Coventry",
-        "date": "19/12/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "1 - 1",
-        "venue": "فصل 2627",
-        "referee": "C Pawson",
-        "refAssignedByApi": true,
-        "stateVal": 1,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 2,
-        "source": "football-data.co.uk"
-      },
-      {
-        "id": "fduk-past-eng.1-19",
-        "home": "Brentford",
-        "away": "Newcastle",
-        "date": "19/12/2026",
-        "status": "past",
-        "isLive": false,
-        "score": "1 - 4",
-        "venue": "فصل 2627",
-        "referee": "T Bramall",
-        "refAssignedByApi": true,
-        "stateVal": -2,
-        "crowdVal": 6,
-        "varVal": 5,
-        "marketLine": 4.0,
-        "actualYc": 4,
         "source": "football-data.co.uk"
       }
     ],
@@ -2978,10 +2978,34 @@
     {
       "id": "c-kavanagh",
       "name": "C Kavanagh",
+      "matches": 13,
+      "yc": 56,
+      "ycpg": 4.31,
+      "foulsPg": 24.92
+    },
+    {
+      "id": "j-gillett",
+      "name": "J Gillett",
       "matches": 12,
-      "yc": 54,
-      "ycpg": 4.5,
-      "foulsPg": 25.33
+      "yc": 62,
+      "ycpg": 5.17,
+      "foulsPg": 24.42
+    },
+    {
+      "id": "a-madley",
+      "name": "A Madley",
+      "matches": 12,
+      "yc": 49,
+      "ycpg": 4.08,
+      "foulsPg": 24.58
+    },
+    {
+      "id": "d-england",
+      "name": "D England",
+      "matches": 11,
+      "yc": 43,
+      "ycpg": 3.91,
+      "foulsPg": 21.55
     },
     {
       "id": "m-oliver",
@@ -2992,28 +3016,12 @@
       "foulsPg": 22.18
     },
     {
-      "id": "j-gillett",
-      "name": "J Gillett",
+      "id": "s-attwell",
+      "name": "S Attwell",
       "matches": 11,
-      "yc": 54,
-      "ycpg": 4.91,
-      "foulsPg": 24.36
-    },
-    {
-      "id": "a-madley",
-      "name": "A Madley",
-      "matches": 11,
-      "yc": 45,
-      "ycpg": 4.09,
-      "foulsPg": 24.91
-    },
-    {
-      "id": "d-england",
-      "name": "D England",
-      "matches": 10,
-      "yc": 39,
-      "ycpg": 3.9,
-      "foulsPg": 21.9
+      "yc": 53,
+      "ycpg": 4.82,
+      "foulsPg": 25.45
     },
     {
       "id": "r-jones",
@@ -3032,14 +3040,6 @@
       "foulsPg": 23.7
     },
     {
-      "id": "s-attwell",
-      "name": "S Attwell",
-      "matches": 10,
-      "yc": 46,
-      "ycpg": 4.6,
-      "foulsPg": 25.0
-    },
-    {
       "id": "j-brooks",
       "name": "J Brooks",
       "matches": 10,
@@ -3048,28 +3048,28 @@
       "foulsPg": 23.5
     },
     {
+      "id": "c-pawson",
+      "name": "C Pawson",
+      "matches": 10,
+      "yc": 33,
+      "ycpg": 3.3,
+      "foulsPg": 23.2
+    },
+    {
+      "id": "t-bramall",
+      "name": "T Bramall",
+      "matches": 9,
+      "yc": 29,
+      "ycpg": 3.22,
+      "foulsPg": 19.89
+    },
+    {
       "id": "p-tierney",
       "name": "P Tierney",
       "matches": 9,
       "yc": 38,
       "ycpg": 4.22,
       "foulsPg": 24.78
-    },
-    {
-      "id": "c-pawson",
-      "name": "C Pawson",
-      "matches": 9,
-      "yc": 31,
-      "ycpg": 3.44,
-      "foulsPg": 23.44
-    },
-    {
-      "id": "t-bramall",
-      "name": "T Bramall",
-      "matches": 8,
-      "yc": 26,
-      "ycpg": 3.25,
-      "foulsPg": 20.25
     },
     {
       "id": "t-harrington",
@@ -3082,10 +3082,10 @@
     {
       "id": "s-hooper",
       "name": "S Hooper",
-      "matches": 6,
-      "yc": 33,
-      "ycpg": 5.5,
-      "foulsPg": 24.17
+      "matches": 7,
+      "yc": 37,
+      "ycpg": 5.29,
+      "foulsPg": 23.14
     },
     {
       "id": "f-hallam",
@@ -3112,20 +3112,20 @@
       "foulsPg": 20.0
     },
     {
+      "id": "j-smith",
+      "name": "J Smith",
+      "matches": 3,
+      "yc": 14,
+      "ycpg": 4.67,
+      "foulsPg": 21.67
+    },
+    {
       "id": "t-kirk",
       "name": "T Kirk",
       "matches": 3,
       "yc": 17,
       "ycpg": 5.67,
       "foulsPg": 22.0
-    },
-    {
-      "id": "j-smith",
-      "name": "J Smith",
-      "matches": 2,
-      "yc": 10,
-      "ycpg": 5.0,
-      "foulsPg": 22.5
     },
     {
       "id": "l-smith",
@@ -3138,10 +3138,10 @@
     {
       "id": "a-kitchen",
       "name": "A Kitchen",
-      "matches": 1,
-      "yc": 2,
-      "ycpg": 2.0,
-      "foulsPg": 21.0
+      "matches": 2,
+      "yc": 8,
+      "ycpg": 4.0,
+      "foulsPg": 23.0
     }
   ]
 }
